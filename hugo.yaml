@@ -1,5 +1,5 @@
 baseURL: https://example.docsy.dev
-title: Goldydocs
+title: Kagenti
 
 # cSpell:ignore goldmark github hugo readingtime docsy subdir lastmod pygments linenos catmullrom norsk gu slugorcontentbasename
 
@@ -57,27 +57,27 @@ imaging:
 languages:
   en:
     languageName: English
-    title: Goldydocs
+    title: Kagenti
     params:
-      description: A Docsy example site
+      description: Kagenti web site
   # cSpell:disable
-  no:
-    languageName: Norsk
-    contentDir: content/no
-    title: Gulldoks
-    params:
-      description: Docsy er operativsystem for skyen
-      time_format_default: 02.01.2006
-      time_format_blog: 02.01.2006
-  fa:
-    languageDirection: rtl
-    languageName: 'فارسی (Persian)'
-    contentDir: content/fa
-    title: 'اسناد گلدی'
-    params:
-      description: 'یک نمونه برای پوسته داکسی'
-      time_format_default: 2006.01.02
-      time_format_blog: 2006.01.02
+  # no:
+  #   languageName: Norsk
+  #   contentDir: content/no
+  #   title: Gulldoks
+  #   params:
+  #     description: Docsy er operativsystem for skyen
+  #     time_format_default: 02.01.2006
+  #     time_format_blog: 02.01.2006
+  # fa:
+  #   languageDirection: rtl
+  #   languageName: 'فارسی (Persian)'
+  #   contentDir: content/fa
+  #   title: 'اسناد گلدی'
+  #   params:
+  #     description: 'یک نمونه برای پوسته داکسی'
+  #     time_format_default: 2006.01.02
+  #     time_format_blog: 2006.01.02
   # cSpell:enable
 
 markup:
@@ -132,10 +132,10 @@ params:
   version: 0.15.0
 
   # Repository configuration (URLs for in-page links to opening issues and suggesting changes)
-  github_repo: https://github.com/google/docsy-example
+  github_repo: https://github.com/kagenti/kagenti
 
   # An optional link to a related project repo. For example, the sibling repository where your product code lives.
-  github_project_repo: https://github.com/google/docsy
+  # github_project_repo: https://github.com/kagenti/kagenti
 
   # Specify a value here if your content directory is not in your repo's root directory
   # github_subdir: ""
@@ -145,7 +145,7 @@ params:
   github_branch: main
 
   # Google Custom Search Engine ID. Remove or comment out to disable search.
-  gcs_engine_id: d72aa9b2712488cc3
+  # gcs_engine_id: d72aa9b2712488cc3
 
   # Enable Lunr.js offline search
   offlineSearch: false

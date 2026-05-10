@@ -1,17 +1,22 @@
 ---
-title: Goldydocs
-description: Porridge temperature assessment &mdash; in the cloud!
+title: Kagenti
+description: Govern agents your teams already use.<br>Deploy new agents on the same platform.<br>Secure everything with zero-trust identity.
 params:
   body_class: td-navbar-links-all-active
 ---
 
 {{% blocks/cover
-  title="Welcome to Goldydocs: A Docsy Example and Starter Project!"
+  title="The open-source platform for deploying, securing, and governing AI agents."
   height="full td-below-navbar"
   image_anchor="top"
+  color="primary bg-gradient td-below-navbar"
 %}}
 
 <!--
+  Want a cover with the image?  Remove the 'color='
+  line above.  (Note that the Kagenti image doesn't
+  look good when scaled.)
+
   Want a cover without an image?
   Add the following argument to the blocks/cover shortcode:
     color="primary bg-gradient td-below-navbar"
@@ -40,20 +45,16 @@ params:
 
 {{% blocks/lead color="white" %}}
 
-Goldydocs provides a single web UI providing visibility into porridge
-temperature, chair size, and bed softness metrics! You can even find out who's
-been eating **your** porridge.
-
-(Sadly, Goldydocs isn't a real project, but you can use this site as an example
-to create your own real websites with [Docsy](https://docsy.dev))
+Open-source infrastructure built
+on the stack you already run.
 
 {{% /blocks/lead %}}
 
 {{% blocks/section color="primary" type="row" %}}
 
-{{% blocks/feature title="New chair metrics!" icon="fa-lightbulb" %}}
+{{% blocks/feature title="@@@ New chair metrics!" icon="fa-lightbulb" %}}
 
-The Goldydocs UI now shows chair size metrics by default.
+@@@ The Goldydocs UI now shows chair size metrics by default.
 
 Please follow this space for updates!
 
@@ -61,14 +62,14 @@ Please follow this space for updates!
 
 {{% blocks/feature
   title="Contributions welcome!" icon="fab fa-github"
-  url="https://github.com/google/docsy-example"
+  url="https://github.com/kagenti/kagenti"
 %}}
 
-We do a [Pull Request](https://github.com/google/docsy-example/pulls)
-contributions workflow on **GitHub**. New users are always welcome!
+[Contributor Guidelines](https://github.com/kagenti/kagenti/blob/main/CONTRIBUTING.md). New users are always welcome!
 
 {{% /blocks/feature %}}
 
+<!--
 {{% blocks/feature
   title="Follow us on X!" icon="fab fa-x-twitter"
   url="https://x.com/docsydocs"
@@ -77,6 +78,7 @@ contributions workflow on **GitHub**. New users are always welcome!
 For announcement of latest features etc.
 
 {{% /blocks/feature %}}
+-->
 
 {{% /blocks/section %}}
 

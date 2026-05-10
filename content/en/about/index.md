@@ -1,14 +1,15 @@
 ---
-title: About Goldydocs
+title: About Kagenti
 linkTitle: About
-description: A sample site using the Docsy Hugo theme.
+description: About Kagenti
 menu: { main: { weight: 10 } }
 ---
 
 {{% blocks/cover
-  title="About Goldydocs"
+  title="About Kagenti"
   height="auto td-below-navbar"
   image_anchor="bottom"
+  color="primary bg-gradient td-below-navbar"
 %}}
 
 <!-- prettier-ignore -->
