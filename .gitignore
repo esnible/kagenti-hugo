@@ -4,4 +4,9 @@ node_modules/
 package-lock.json
 .hugo_build.lock
 .tmp/
+
+# Mac image caches
 .DS_Store
+
+# Created by Claude Code in sandboxes, sometimes
+Applications/

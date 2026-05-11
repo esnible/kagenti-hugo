@@ -1,14 +1,13 @@
 ---
-title: Concepts
+title: Security
 description: >
-  What does your user need to understand about your project in order to use it -
-  or potentially contribute to it?
-weight: 4
+  AuthBridge injects zero-trust workload identity and JWT enforcement at deploy time. SPIRE issues cryptographic workload identities; Keycloak manages OAuth2 token scoping and validation.
+weight: 14
 ---
 
 {{% pageinfo %}}
 
-This is a placeholder page that shows you how to use this template site.
+@@@ This is a placeholder page that shows you how to use this template site.
 
 {{% /pageinfo %}}
 

@@ -7,11 +7,11 @@ weight: 8
 
 {{% pageinfo color="warning td-max-width-on-larger-screens mx-0" %}}
 
-This is a placeholder page. Replace it with your own content.
+@@@ This is a placeholder page. Replace it with your own content.
 
 {{% /pageinfo %}}
 
-Tutorials are **complete worked examples** made up of **multiple tasks** that
+@@@ Tutorials are **complete worked examples** made up of **multiple tasks** that
 guide the user through a relatively simple but realistic scenario: building an
 application that uses some of your project’s features, for example. If you have
 already created some Examples for your project you can base Tutorials on them.

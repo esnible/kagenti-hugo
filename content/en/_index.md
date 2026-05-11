@@ -52,6 +52,7 @@ on the stack you already run.
 
 {{% blocks/section color="primary" type="row" %}}
 
+<!--
 {{% blocks/feature title="@@@ New chair metrics!" icon="fa-lightbulb" %}}
 
 @@@ The Goldydocs UI now shows chair size metrics by default.
@@ -59,6 +60,7 @@ on the stack you already run.
 Please follow this space for updates!
 
 {{% /blocks/feature %}}
+-->
 
 {{% blocks/feature
   title="Contributions welcome!" icon="fab fa-github"
@@ -80,6 +82,7 @@ For announcement of latest features etc.
 {{% /blocks/feature %}}
 -->
 
+<!--
 {{% /blocks/section %}}
 
 {{% blocks/section color="white" type="row text-center h1" %}}
@@ -87,9 +90,12 @@ For announcement of latest features etc.
 This is the second section
 
 {{% /blocks/section %}}
+-->
 
+<!--
 {{% blocks/section color="secondary" type="row text-center h1" %}}
 
 This is the another section with center alignment
 
 {{% /blocks/section %}}
+-->

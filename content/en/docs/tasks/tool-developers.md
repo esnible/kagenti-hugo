@@ -1,10 +1,11 @@
 ---
-title: Configuring Ponycopters
+title: Tool Developers
 description: >
-  A short lead description about this content page. It can be **bold** or
-  _italic_ and can be split over multiple paragraphs.
+  Develop MCP tools.  Deploy them with Kagenti.
+  Federate them through the MCP Gateway.
+  Test tools through the Kagenti Dashboard.
 date: 2017-01-05
-weight: 2
+weight: 7
 ---
 
 This is a **placeholder page**. For an example of the kind of content that can

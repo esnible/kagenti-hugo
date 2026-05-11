@@ -1,8 +1,7 @@
 ---
-title: Bed and Chair Metrics
+title: Kagenti Administrators
 description: >
-  A short lead description about this content page. It can be **bold** or
-  _italic_ and can be split over multiple paragraphs.
+  Deploy, Secure, Manage, and Troubleshoot agentic workloads.  Manage Kagenti itself.
 date: 2017-01-05
 weight: 2
 ---
