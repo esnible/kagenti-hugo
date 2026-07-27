@@ -53,9 +53,9 @@ on the stack you already run.
 {{% blocks/section color="primary" type="row" %}}
 
 <!--
-{{% blocks/feature title="@@@ New chair metrics!" icon="fa-lightbulb" %}}
+{{% blocks/feature title="New chair metrics!" icon="fa-lightbulb" %}}
 
-@@@ The Goldydocs UI now shows chair size metrics by default.
+The Goldydocs UI now shows chair size metrics by default.
 
 Please follow this space for updates!
 

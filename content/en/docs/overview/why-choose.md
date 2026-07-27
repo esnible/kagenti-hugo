@@ -1,6 +1,6 @@
 ---
 title: Why choose Kagenti?
-# description: What is the Kagenti project?
+description: Kagenti enhances existing agent frameworks with production-ready infrastructure.
 weight: 3
 ---
 

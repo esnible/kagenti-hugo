@@ -1,6 +1,6 @@
 ---
 title: Quickstart
-# description: Quickstart
+description: Install Kagenti on a Kubernetes cluster
 weight: 5
 ---
 

@@ -1,10 +1,8 @@
 ---
 title: What is Kagenti?
-# description: What is the Kagenti project?
+description: "Kagenti is an infrastructure layer that manages agent-to-agent and agent-to-tool communication in agentic applications, ensuring secure interactions."
 weight: 2
 ---
-
-**Kagenti** is an infrastructure layer that manages agent-to-agent and agent-to-tool communication in agentic applications, ensuring secure interactions.
 
 Kagenti is a *framework-neutral*, *scalable*, and *secure* platform for deploying and orchestrating AI agents through standardized agent communication protocols (A2A, MCP).
 
